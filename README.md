@@ -129,6 +129,10 @@ Easily extract query parameters from incoming requests:
 get("/hello", (req, res) -> "Hello " + req.getValues("name"));
 // URL: /App/hello?name=Pedro → Response: "Hello Pedro"
 ```
+<img width="790" height="317" alt="image" src="https://github.com/user-attachments/assets/01afa3b2-3618-4c82-94e9-2417de59c77f" />
+
+<img width="651" height="306" alt="image" src="https://github.com/user-attachments/assets/85e7f388-b78f-484a-81a3-cc22ba38d299" />
+
 
 ### 3. Static File Location Specification
 
