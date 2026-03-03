@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MicroWebFramework - Demo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 MicroWebFramework</h1>
+            <p class="subtitle">A lightweight Java web framework for REST services</p>
+        </header>
+
+        <main>
+            <section class="demo-section">
+                <h2>REST API Demo</h2>
+                
+                <div class="card">
+                    <h3>Hello Endpoint</h3>
+                    <p>Test the <code>/App/hello</code> endpoint with a name parameter:</p>
+                    <div class="input-group">
+                        <input type="text" id="nameInput" placeholder="Enter your name" value="Pedro">
+                        <button onclick="testHello()">Say Hello</button>
+                    </div>
+                    <div id="helloResult" class="result"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Pi Endpoint</h3>
+                    <p>Get the value of π from <code>/App/pi</code>:</p>
+                    <button onclick="testPi()">Get Pi Value</button>
+                    <div id="piResult" class="result"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Calculator Endpoint</h3>
+                    <p>Use the <code>/App/calculate</code> endpoint:</p>
+                    <div class="input-group">
+                        <input type="number" id="num1Input" placeholder="Number 1" value="10">
+                        <select id="operationSelect">
+                            <option value="add">+</option>
+                            <option value="subtract">-</option>
+                            <option value="multiply">×</option>
+                            <option value="divide">÷</option>
+                        </select>
+                        <input type="number" id="num2Input" placeholder="Number 2" value="5">
+                        <button onclick="testCalculate()">Calculate</button>
+                    </div>
+                    <div id="calcResult" class="result"></div>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <h2>API Endpoints</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Method</th>
+                            <th>Endpoint</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="method get">GET</span></td>
+                            <td><code>/App/hello?name={name}</code></td>
+                            <td>Returns a greeting with the provided name</td>
+                        </tr>
+                        <tr>
+                            <td><span class="method get">GET</span></td>
+                            <td><code>/App/pi</code></td>
+                            <td>Returns the value of Pi</td>
+                        </tr>
+                        <tr>
+                            <td><span class="method get">GET</span></td>
+                            <td><code>/App/calculate?num1={n}&num2={n}&op={op}</code></td>
+                            <td>Performs arithmetic operations</td>
+                        </tr>
+                        <tr>
+                            <td><span class="method get">GET</span></td>
+                            <td><code>/App/time</code></td>
+                            <td>Returns current server time</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="architecture-section">
+                <h2>Framework Architecture</h2>
+                <div class="architecture-diagram">
+                    <div class="component">
+                        <div class="component-title">Client Request</div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    <div class="component">
+                        <div class="component-title">MicroWebFramework</div>
+                        <div class="component-desc">Route Matching & Request Parsing</div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    <div class="split">
+                        <div class="component small">
+                            <div class="component-title">REST Handler</div>
+                            <div class="component-desc">Lambda Functions</div>
+                        </div>
+                        <div class="component small">
+                            <div class="component-title">Static Files</div>
+                            <div class="component-desc">HTML, CSS, JS, Images</div>
+                        </div>
+                    </div>
+                    <div class="component">
+                        <div class="arrow">↓</div>
+                        <div class="component-title">HTTP Response</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>MicroWebFramework © 2026 - Built with ☕ Java</p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
